@@ -10,9 +10,3 @@ def encrypt(text, shift=3):
 
 def decrypt(text, shift=3):
     return encrypt(text, -shift)
-texto = input("Ingresa un mensaje: ")
-
-cifrado = encrypt(texto)
-
-print("Mensaje cifrado:", cifrado)
-print("Mensaje descifrado:", decrypt(cifrado))
